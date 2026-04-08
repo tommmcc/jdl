@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JDL - Untitled</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="light" data-lined="off">
+  <main class="app-shell">
+    <section id="editorShell" class="editor-shell">
+      <div class="note-toolbar">
+        <div class="note-toolbar-left">
+          <span class="brand">JDL</span>
+          <span id="fileName" class="filename">Untitled.txt</span>
+        </div>
+
+        <div class="note-toolbar-right">
+          <button id="loadBtn" type="button">Load</button>
+          <button id="saveBtn" type="button">Save</button>
+          <button id="linedBtn" type="button" aria-pressed="false">Lines: Off</button>
+          <button id="themeBtn" type="button" aria-pressed="false">Dark Mode</button>
+        </div>
+      </div>
+
+      <textarea
+        id="editor"
+        spellcheck="true"
+        aria-label="Text editor"
+        autofocus
+      ></textarea>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
