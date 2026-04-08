@@ -1,2 +1,40 @@
 # jdl
-JotDownLog (JDL) is a minimal Notepad alternative built with .NET and WPF. The goal is a fast, lightweight text editor that preserves the simplicity of classic Notepad while improving the visual experience.
+a simple text editor that runs in your browser.
+
+# features
+- plain text editing
+- save files to your device
+- load existing files
+- light/dark mode
+- lined paper toggle
+- works on windows, macos & linux
+
+# getting started
+
+open index.html in your browser.
+
+# why jdl
+
+i wanted a simple text editor that runs anywhere.
+most tools are either too basic or too complex. this keeps things simple and focused.
+
+# tech
+- html
+- css
+- javascript
+
+# notes
+- files are saved using browser download
+- loading uses the file picker
+- nothing is stored online
+
+# future ideas
+- autosave
+- word count
+- fonts
+
+# inspiration
+- notepad
+
+# license
+n/a
