@@ -31,7 +31,7 @@ most tools are either too basic or too complex. this keeps things simple and foc
 # future ideas
 - autosave
 - word count
-- fonts
+- fonts: inter, lato & arimo
 
 # inspiration
 - notepad
