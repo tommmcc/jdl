@@ -1,5 +1,5 @@
 # jdl
-a simple text editor that runs in your browser.
+a simple text editor that runs in your browser: https://tommmcc.github.io/jdl/
 
 # features
 - plain text editing
