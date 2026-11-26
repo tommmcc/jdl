@@ -13,11 +13,6 @@ a simple text editor that runs in your browser: https://tommmcc.github.io/jdl/
 
 open index.html in your browser.
 
-# why jdl
-
-i wanted a simple text editor that runs anywhere.
-most tools are either too basic or too complex. this keeps things simple and focused.
-
 # tech
 - html
 - css
