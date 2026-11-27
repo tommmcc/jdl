@@ -124,8 +124,6 @@ button:hover {
   caret-color: var(--editor-text);
 }
 
-/* This is the important part:
-   the top padding becomes part of the first line rhythm */
 body[data-lined="on"] #editor {
   padding-top: 32px;
   background-image: repeating-linear-gradient(
