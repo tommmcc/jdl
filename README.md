@@ -9,10 +9,6 @@ a simple text editor that runs in your browser: https://tommmcc.github.io/jdl/
 - lined paper toggle
 - works on windows, macos & linux
 
-# getting started
-
-open index.html in your browser.
-
 # tech
 - html
 - css
@@ -31,6 +27,3 @@ open index.html in your browser.
 
 # inspiration
 - notepad
-
-# license
-n/a
